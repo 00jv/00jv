@@ -1,60 +1,32 @@
-<div align="center">
-    <a href="https://git.io/typing-svg">
-        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=34F713&width=435&lines=Graduated+in+Systems+Development;Systems+Development+Technician;FullStack+Developer" alt="Typing SVG" />
-    </a>
-</div>
+<h1 align="center">João Victor Fagundes de Matos</h1>
 
-<div align="center">
-    <img src="./img/Designer.jpeg" alt="Banner" width="100%" />
-</div>
+<p align="center"><strong>Desenvolvedor full-stack · Arquitetura de software</strong></p>
 
-<h3>I'm a full-stack developer in Brazil</h3>
-<ul>
-    <li>🔭 I’m currently working on <strong>Inovatec-JP</strong></li>
-    <li>🌱 I’m currently learning <strong>analysis and systems development</strong></li>
-    <li>👯 I’m looking to collaborate on <strong>health department projects</strong></li>
-    <li>👨‍💻 All of my projects are available at <a href="https://www.linkedin.com/in/jo%C3%A3o-victor-fagundes-de-matos-1b5aba205/">João Victor Fagundes de Matos</a></li>
-    <li>💬 Ask me about <strong>react, react native, javascript, typescript, java</strong></li>
-    <li>📫 How to reach me <strong>jvmatosfagundes@gmail.com</strong></li>
-</ul>
-
-<h3 align="center">My Trophies 🏆</h3>
 <p align="center">
-    <a href="https://github.com/ryo-ma/github-profile-trophy">
-        <img src="https://github-profile-trophy.vercel.app/?username=00jv&theme=tokyonight" alt="GitHub Trophies" />
-    </a>
+  <a href="https://victor-site-nine.vercel.app/">Portfólio</a> ·
+  <a href="https://www.linkedin.com/in/jo%C3%A3o-victor-fagundes-de-matos-1b5aba205/">LinkedIn</a> ·
+  <a href="mailto:jvmatosfagundes@gmail.com">E-mail</a>
 </p>
 
-<div align="center">
-    <table>
-        <tr>
-            <td align="center">
-                <h3>Commits made by me 📈</h3>
-                <img src="https://github-readme-stats.vercel.app/api?username=00jv&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-            </td>
-            <td align="center">
-                <h3>Tech Stack I use the most 🚀</h3>
-                <a href="https://github.com/anuraghazra/github-readme-stats">
-                    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=00jv&layout=compact&theme=tokyonight" alt="Top Languages" />
-                </a>
-            </td>
-        </tr>
-    </table>
-</div>
+## Sobre mim
 
-<h3 align="center">Tech Stacks and Tools 🗃️</h3>
-<p align="center">
-    <img src="https://skillicons.dev/icons?i=nginx,github,js,react,ts,webpack,sass,java,mysql,docker&theme=dark" alt="My Skills" />
-</p>
+Sou desenvolvedor em Sergipe, com formação técnica em Desenvolvimento de Sistemas pelo SENAI e graduação em Análise e Desenvolvimento de Sistemas. Trabalho com aplicações web, APIs e integrações, com experiência em sistemas para a saúde pública.
 
-<h3 align="center">Dev Card 🃏</h3>
-<p align="center">
-    <a href="https://app.daily.dev/00jv">
-        <img src="https://api.daily.dev/devcards/v2/Pp6UgEH2HfdOL9stcNvwW.png?type=wide&r=ael" width="652" alt="João Victor's Dev Card"/>
-    </a>
-</p>
+Atuo da interface ao banco de dados, com foco em autenticação, regras de negócio e publicação de aplicações.
 
-<h3 align="center">✍️ Random Dev Quote</h3>
-<p align="center">
-    <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
-</p>
+## Stack
+
+| Área | Tecnologias |
+| :--- | :--- |
+| Front-end | React, Next.js, TypeScript |
+| APIs e back-end | Node.js, Express, REST, Prisma |
+| Dados | PostgreSQL, Supabase |
+| Infraestrutura | Docker, Nginx, CI/CD |
+
+## Projetos em destaque
+
+| Projeto | O que você encontra | Código |
+| :--- | :--- | :--- |
+| **Clube Estrelinhas** | Interface em Next.js e API em Express com Prisma e documentação Swagger. | [Front-end](https://github.com/00jv/clube-estrelinhas-frontend) · [Back-end](https://github.com/00jv/clube-estrelinhas-backend) |
+| **Te Quero Presentes** | Site em Next.js com elementos 3D em Three.js. | [Repositório](https://github.com/00jv/site-te-quero-presentes) |
+| **Portfólio pessoal** | Site em Next.js com minha trajetória e uma seleção de projetos. | [Repositório](https://github.com/00jv/victor_site) |
